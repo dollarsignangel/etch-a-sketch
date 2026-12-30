@@ -3,15 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Etch-a-Sketch</title>
+
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <h1>Etch-a-Sketch</h1>
+    <main class="app">
+      <header class="app-header">
+        <div class="intro">
+          <p class="eyebrow">A LITTLE DIGITAL SKETCHPAD</p>
+          <h1>Etch-a-Sketch</h1>
+          <p class="intro-text">
+            Move your pointer across the canvas and let your creativity flow.
+          </p>
+        </div>
 
-    <button id="resize-btn">Change grid size</button>
+        <div class="controls">
+          <button id="resize-btn" type="button">Create new grid</button>
+          <p class="control-hint">Choose between 1 and 100 squares per side.</p>
+        </div>
+      </header>
 
-    <div id="grid-container"></div>
+      <section class="workspace" aria-label="Drawing area">
+        <div class="canvas-shell">
+          <div id="grid-container" aria-label="Drawing canvas"></div>
+        </div>
+
+        <div class="canvas-footer">
+          <span id="grid-size-label">16 × 16</span>
+          <span class="canvas-tip">Move your pointer to draw</span>
+        </div>
+      </section>
+
+      <footer class="app-footer">Built with HTML, CSS & JavaScript</footer>
+    </main>
   </body>
 </html>
